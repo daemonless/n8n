@@ -18,12 +18,8 @@ Fair-code workflow automation platform with native AI capabilities — combine v
 | **Source** | [https://github.com/n8n-io/n8n](https://github.com/n8n-io/n8n) |
 | **Website** | [https://n8n.io/](https://n8n.io/) |
 
-## Version Tags
-| Tag | Description | Best For |
-| :--- | :--- | :--- |
-| `latest` | **Upstream Binary**. Built from official release. | Most users — recommended. |
-
 ## Prerequisites
+
 Before deploying, ensure your host environment is ready. See the [Quick Start Guide](https://daemonless.io/guides/quick-start) for host setup instructions.
 
 ## Deployment
@@ -423,6 +419,14 @@ OPTION from=ghcr.io/daemonless/n8n:${tag}
 
 Save the files above, then run `appjail-director up`.
 
+### Fjord
+
+Install and manage **n8n** on FreeBSD with [fjord](https://fjord.daemonless.io):
+
+```bash
+fjord install n8n
+```
+
 ## Parameters
 
 ### Environment Variables
@@ -452,6 +456,11 @@ Save the files above, then run `appjail-director up`.
 | Port | Protocol | Description |
 |------|----------|-------------|
 | `5678` | TCP | Web UI |
+
+## Version Tags
+| Tag | Description | Best For |
+| :--- | :--- | :--- |
+| `latest` | **Upstream Binary**. Built from official release. | Most users — recommended. |
 
 **Architectures:** amd64
 **User:** `bsd` (UID/GID via PUID/PGID, defaults to 1000:1000)
