@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-07T10:01:36Z",
+  "generated": "2026-12-11T00:32:42Z",
   "image": "n8n",
   "tags": {
     "latest": {
-      "app_version": "2.50.8",
+      "app_version": "2.50.9",
       "arch": "amd64",
-      "generated": "2026-12-07T09:58:23Z",
+      "generated": "2026-12-11T00:30:27Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -302,7 +302,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.134"
+            "version": "3.135"
           },
           {
             "licenses": [
@@ -788,7 +788,7 @@
               "MPL20"
             ],
             "name": "p5-Mozilla-CA",
-            "version": "20261105"
+            "version": "20261204"
           },
           {
             "licenses": [
@@ -1015,82 +1015,82 @@
           {
             "name": "@ai-sdk/alibaba",
             "purl": "",
-            "version": "2.0.99"
+            "version": "2.0.103"
           },
           {
             "name": "@ai-sdk/amazon-bedrock",
             "purl": "",
-            "version": "5.0.155"
+            "version": "5.0.160"
           },
           {
             "name": "@ai-sdk/anthropic",
             "purl": "",
-            "version": "4.0.115"
+            "version": "4.0.119"
           },
           {
             "name": "@ai-sdk/azure",
             "purl": "",
-            "version": "4.0.138"
+            "version": "4.0.141"
           },
           {
             "name": "@ai-sdk/cohere",
             "purl": "",
-            "version": "4.0.91"
+            "version": "4.0.96"
           },
           {
             "name": "@ai-sdk/deepseek",
             "purl": "",
-            "version": "3.0.94"
+            "version": "3.0.97"
           },
           {
             "name": "@ai-sdk/gateway",
             "purl": "",
-            "version": "4.0.163"
+            "version": "4.0.166"
           },
           {
             "name": "@ai-sdk/google",
             "purl": "",
-            "version": "4.0.133"
+            "version": "4.0.138"
           },
           {
             "name": "@ai-sdk/google-vertex",
             "purl": "",
-            "version": "5.0.155"
+            "version": "5.0.160"
           },
           {
             "name": "@ai-sdk/groq",
             "purl": "",
-            "version": "4.0.91"
+            "version": "4.0.94"
           },
           {
             "name": "@ai-sdk/minimax",
             "purl": "",
-            "version": "3.0.92"
+            "version": "3.0.96"
           },
           {
             "name": "@ai-sdk/mistral",
             "purl": "",
-            "version": "4.0.95"
+            "version": "4.0.98"
           },
           {
             "name": "@ai-sdk/moonshotai",
             "purl": "",
-            "version": "3.0.100"
+            "version": "3.0.103"
           },
           {
             "name": "@ai-sdk/openai",
             "purl": "",
-            "version": "4.0.130"
+            "version": "4.0.133"
           },
           {
             "name": "@ai-sdk/openai-compatible",
             "purl": "",
-            "version": "3.0.100"
+            "version": "3.0.104"
           },
           {
             "name": "@ai-sdk/otel",
             "purl": "",
-            "version": "1.0.191"
+            "version": "1.0.195"
           },
           {
             "name": "@ai-sdk/provider",
@@ -1160,12 +1160,12 @@
           {
             "name": "@aws-sdk/checksums",
             "purl": "",
-            "version": "3.1002.8"
+            "version": "3.1002.9"
           },
           {
             "name": "@aws-sdk/client-bedrock-agent-runtime",
             "purl": "",
-            "version": "3.1185.0"
+            "version": "3.1189.0"
           },
           {
             "name": "@aws-sdk/client-bedrock-runtime",
@@ -1180,17 +1180,17 @@
           {
             "name": "@aws-sdk/client-kendra",
             "purl": "",
-            "version": "3.1185.0"
+            "version": "3.1189.0"
           },
           {
             "name": "@aws-sdk/client-s3",
             "purl": "",
-            "version": "3.1185.0"
+            "version": "3.1189.0"
           },
           {
             "name": "@aws-sdk/client-sagemaker",
             "purl": "",
-            "version": "3.1185.0"
+            "version": "3.1189.0"
           },
           {
             "name": "@aws-sdk/client-secrets-manager",
@@ -1205,7 +1205,7 @@
           {
             "name": "@aws-sdk/client-sts",
             "purl": "",
-            "version": "3.1185.0"
+            "version": "3.1189.0"
           },
           {
             "name": "@aws-sdk/core",
@@ -1265,7 +1265,7 @@
           {
             "name": "@aws-sdk/ec2-metadata-service",
             "purl": "",
-            "version": "3.1185.0"
+            "version": "3.1189.0"
           },
           {
             "name": "@aws-sdk/eventstream-handler-node",
@@ -1275,7 +1275,7 @@
           {
             "name": "@aws-sdk/lib-storage",
             "purl": "",
-            "version": "3.1185.0"
+            "version": "3.1189.0"
           },
           {
             "name": "@aws-sdk/middleware-bucket-endpoint",
@@ -1365,7 +1365,7 @@
           {
             "name": "@aws-sdk/token-providers",
             "purl": "",
-            "version": "3.1185.0"
+            "version": "3.1188.0"
           },
           {
             "name": "@aws-sdk/types",
@@ -1460,7 +1460,7 @@
           {
             "name": "@azure/core-rest-pipeline",
             "purl": "",
-            "version": "1.25.1"
+            "version": "1.25.0"
           },
           {
             "name": "@azure/core-tracing",
@@ -1555,7 +1555,7 @@
           {
             "name": "@babel/parser",
             "purl": "",
-            "version": "7.29.17"
+            "version": "7.29.18"
           },
           {
             "name": "@babel/runtime",
@@ -1565,7 +1565,7 @@
           {
             "name": "@babel/types",
             "purl": "",
-            "version": "7.29.17"
+            "version": "7.29.18"
           },
           {
             "name": "@borewit/text-codec",
@@ -1650,7 +1650,7 @@
           {
             "name": "@codemirror/view",
             "purl": "",
-            "version": "6.44.2"
+            "version": "6.44.3"
           },
           {
             "name": "@colors/colors",
@@ -1900,7 +1900,7 @@
           {
             "name": "@ioredis/commands",
             "purl": "",
-            "version": "1.11.0"
+            "version": "1.10.0"
           },
           {
             "name": "@isaacs/cliui",
@@ -2160,32 +2160,32 @@
           {
             "name": "@microsoft/teams.api",
             "purl": "",
-            "version": "2.2.1"
+            "version": "2.2.2"
           },
           {
             "name": "@microsoft/teams.apps",
             "purl": "",
-            "version": "2.2.1"
+            "version": "2.2.2"
           },
           {
             "name": "@microsoft/teams.cards",
             "purl": "",
-            "version": "2.2.1"
+            "version": "2.2.2"
           },
           {
             "name": "@microsoft/teams.common",
             "purl": "",
-            "version": "2.2.1"
+            "version": "2.2.2"
           },
           {
             "name": "@microsoft/teams.graph",
             "purl": "",
-            "version": "2.2.1"
+            "version": "2.2.2"
           },
           {
             "name": "@microsoft/teams.graph-endpoints",
             "purl": "",
-            "version": "2.2.1"
+            "version": "2.2.2"
           },
           {
             "name": "@mistralai/mistralai",
@@ -2225,7 +2225,7 @@
           {
             "name": "@mongodb-js/saslprep",
             "purl": "",
-            "version": "1.6.3"
+            "version": "1.6.5"
           },
           {
             "name": "@mozilla/readability",
@@ -2235,27 +2235,27 @@
           {
             "name": "@n8n/agents",
             "purl": "",
-            "version": "0.35.8"
+            "version": "0.35.9"
           },
           {
             "name": "@n8n/ai-node-sdk",
             "purl": "",
-            "version": "0.40.8"
+            "version": "0.40.9"
           },
           {
             "name": "@n8n/ai-utilities",
             "purl": "",
-            "version": "0.43.8"
+            "version": "0.43.9"
           },
           {
             "name": "@n8n/ai-workflow-builder",
             "purl": "",
-            "version": "1.50.8"
+            "version": "1.50.9"
           },
           {
             "name": "@n8n/api-types",
             "purl": "",
-            "version": "1.50.7"
+            "version": "1.50.8"
           },
           {
             "name": "@n8n/app-sdk",
@@ -2265,82 +2265,82 @@
           {
             "name": "@n8n/backend-common",
             "purl": "",
-            "version": "1.50.8"
+            "version": "1.50.9"
           },
           {
             "name": "@n8n/backend-module-apps",
             "purl": "",
-            "version": "0.6.8"
+            "version": "0.6.9"
           },
           {
             "name": "@n8n/backend-module-code-sandbox",
             "purl": "",
-            "version": "0.3.8"
+            "version": "0.3.9"
           },
           {
             "name": "@n8n/backend-module-data-table",
             "purl": "",
-            "version": "0.5.8"
+            "version": "0.5.9"
           },
           {
             "name": "@n8n/backend-module-execution-ledger",
             "purl": "",
-            "version": "0.4.8"
+            "version": "0.4.9"
           },
           {
             "name": "@n8n/backend-module-execution-limits",
             "purl": "",
-            "version": "0.5.8"
+            "version": "0.5.9"
           },
           {
             "name": "@n8n/backend-module-insights",
             "purl": "",
-            "version": "0.8.8"
+            "version": "0.8.9"
           },
           {
             "name": "@n8n/backend-module-quick-connect",
             "purl": "",
-            "version": "0.7.8"
+            "version": "0.7.9"
           },
           {
             "name": "@n8n/backend-module-workflow-builder",
             "purl": "",
-            "version": "0.7.8"
+            "version": "0.7.9"
           },
           {
             "name": "@n8n/backend-network",
             "purl": "",
-            "version": "1.24.8"
+            "version": "1.24.9"
           },
           {
             "name": "@n8n/backend-services",
             "purl": "",
-            "version": "1.10.8"
+            "version": "1.10.9"
           },
           {
             "name": "@n8n/blob-storage",
             "purl": "",
-            "version": "1.18.8"
+            "version": "1.18.9"
           },
           {
             "name": "@n8n/chat-hub",
             "purl": "",
-            "version": "1.43.7"
+            "version": "1.43.8"
           },
           {
             "name": "@n8n/client-oauth2",
             "purl": "",
-            "version": "1.32.8"
+            "version": "1.32.9"
           },
           {
             "name": "@n8n/composables",
             "purl": "",
-            "version": "1.40.8"
+            "version": "1.40.9"
           },
           {
             "name": "@n8n/config",
             "purl": "",
-            "version": "2.48.3"
+            "version": "2.48.4"
           },
           {
             "name": "@n8n/constants",
@@ -2350,17 +2350,17 @@
           {
             "name": "@n8n/db",
             "purl": "",
-            "version": "1.50.8"
+            "version": "1.50.9"
           },
           {
             "name": "@n8n/decorators",
             "purl": "",
-            "version": "1.50.7"
+            "version": "1.50.8"
           },
           {
             "name": "@n8n/design-system",
             "purl": "",
-            "version": "2.49.8"
+            "version": "2.49.9"
           },
           {
             "name": "@n8n/di",
@@ -2370,7 +2370,7 @@
           {
             "name": "@n8n/engine",
             "purl": "",
-            "version": "0.30.4"
+            "version": "0.30.5"
           },
           {
             "name": "@n8n/errors",
@@ -2380,7 +2380,7 @@
           {
             "name": "@n8n/expression-runtime",
             "purl": "",
-            "version": "0.41.6"
+            "version": "0.41.7"
           },
           {
             "name": "@n8n/frontend-constants",
@@ -2400,22 +2400,22 @@
           {
             "name": "@n8n/i18n",
             "purl": "",
-            "version": "2.50.8"
+            "version": "2.50.9"
           },
           {
             "name": "@n8n/imap",
             "purl": "",
-            "version": "0.36.0"
+            "version": "0.36.1"
           },
           {
             "name": "@n8n/inbound-auth",
             "purl": "",
-            "version": "0.9.7"
+            "version": "0.9.8"
           },
           {
             "name": "@n8n/instance-ai",
             "purl": "",
-            "version": "1.35.8"
+            "version": "1.35.9"
           },
           {
             "name": "@n8n/json-schema-to-zod",
@@ -2425,22 +2425,22 @@
           {
             "name": "@n8n/mcp-apps",
             "purl": "",
-            "version": "0.27.8"
+            "version": "0.27.9"
           },
           {
             "name": "@n8n/mcp-browser",
             "purl": "",
-            "version": "0.27.2"
+            "version": "0.27.3"
           },
           {
             "name": "@n8n/n8n-nodes-langchain",
             "purl": "",
-            "version": "2.50.8"
+            "version": "2.50.9"
           },
           {
             "name": "@n8n/node-engine-compatibility",
             "purl": "",
-            "version": "0.18.8"
+            "version": "0.18.9"
           },
           {
             "name": "@n8n/permissions",
@@ -2455,7 +2455,7 @@
           {
             "name": "@n8n/scheduler",
             "purl": "",
-            "version": "1.19.7"
+            "version": "1.19.8"
           },
           {
             "name": "@n8n/syslog-client",
@@ -2465,22 +2465,22 @@
           {
             "name": "@n8n/task-runner",
             "purl": "",
-            "version": "2.50.8"
+            "version": "2.50.9"
           },
           {
             "name": "@n8n/telemetry",
             "purl": "",
-            "version": "1.18.7"
+            "version": "1.18.8"
           },
           {
             "name": "@n8n/tournament",
             "purl": "",
-            "version": "1.17.0"
+            "version": "1.17.1"
           },
           {
             "name": "@n8n/typeorm",
             "purl": "",
-            "version": "0.15.0"
+            "version": "0.15.1"
           },
           {
             "name": "@n8n/typescript-config",
@@ -2490,17 +2490,17 @@
           {
             "name": "@n8n/utils",
             "purl": "",
-            "version": "1.57.0"
+            "version": "1.57.1"
           },
           {
             "name": "@n8n/workflow-engine-check",
             "purl": "",
-            "version": "0.3.7"
+            "version": "0.3.8"
           },
           {
             "name": "@n8n/workflow-sdk",
             "purl": "",
-            "version": "0.43.7"
+            "version": "0.43.8"
           },
           {
             "name": "@n8n_io/ai-assistant-sdk",
@@ -2905,17 +2905,17 @@
           {
             "name": "@playwright/test",
             "purl": "",
-            "version": "1.65.2"
+            "version": "1.66.0"
           },
           {
             "name": "@posthog/core",
             "purl": "",
-            "version": "1.71.5"
+            "version": "1.73.0"
           },
           {
             "name": "@posthog/types",
             "purl": "",
-            "version": "1.428.1"
+            "version": "1.428.2"
           },
           {
             "name": "@protobufjs/aspromise",
@@ -3065,7 +3065,7 @@
           {
             "name": "@sentry/node-cpu-profiler",
             "purl": "",
-            "version": "2.4.6"
+            "version": "2.5.0"
           },
           {
             "name": "@sentry/node-native",
@@ -3140,7 +3140,7 @@
           {
             "name": "@simple-git/argv-parser",
             "purl": "",
-            "version": "2.0.1"
+            "version": "3.0.0"
           },
           {
             "name": "@slack/logger",
@@ -3465,7 +3465,7 @@
           {
             "name": "@tanstack/virtual-core",
             "purl": "",
-            "version": "3.19.17"
+            "version": "3.20.0"
           },
           {
             "name": "@tanstack/vue-table",
@@ -3475,7 +3475,7 @@
           {
             "name": "@tanstack/vue-virtual",
             "purl": "",
-            "version": "3.13.58"
+            "version": "3.13.60"
           },
           {
             "name": "@techteamer/ocsp",
@@ -3725,7 +3725,7 @@
           {
             "name": "@types/express-serve-static-core",
             "purl": "",
-            "version": "5.1.3"
+            "version": "5.1.4"
           },
           {
             "name": "@types/http-errors",
@@ -4005,12 +4005,12 @@
           {
             "name": "@zenfs/core",
             "purl": "",
-            "version": "2.9.0"
+            "version": "2.9.1"
           },
           {
             "name": "@zenfs/streams",
             "purl": "",
-            "version": "1.0.2"
+            "version": "1.0.3"
           },
           {
             "name": "@zilliz/milvus2-sdk-node",
@@ -4085,7 +4085,7 @@
           {
             "name": "ai",
             "purl": "",
-            "version": "7.1.1"
+            "version": "7.1.4"
           },
           {
             "name": "ajv",
@@ -4100,7 +4100,7 @@
           {
             "name": "alasql",
             "purl": "",
-            "version": "4.4.0"
+            "version": "4.4.3"
           },
           {
             "name": "alien-signals",
@@ -4635,7 +4635,7 @@
           {
             "name": "cluster-key-slot",
             "purl": "",
-            "version": "1.1.2"
+            "version": "1.1.1"
           },
           {
             "name": "cmd-shim",
@@ -5340,7 +5340,7 @@
           {
             "name": "fast-json-patch",
             "purl": "",
-            "version": "3.1.2"
+            "version": "3.1.3"
           },
           {
             "name": "fast-text-encoding",
@@ -5440,7 +5440,7 @@
           {
             "name": "flatted",
             "purl": "",
-            "version": "3.4.2"
+            "version": "3.6.1"
           },
           {
             "name": "fn.name",
@@ -5730,7 +5730,7 @@
           {
             "name": "hono",
             "purl": "",
-            "version": "4.13.23"
+            "version": "4.13.24"
           },
           {
             "name": "hosted-git-info",
@@ -5800,7 +5800,7 @@
           {
             "name": "ibm-cloud-sdk-core",
             "purl": "",
-            "version": "5.9.6"
+            "version": "5.9.7"
           },
           {
             "name": "iceberg-js",
@@ -5890,7 +5890,7 @@
           {
             "name": "ioredis",
             "purl": "",
-            "version": "5.3.2"
+            "version": "5.11.1"
           },
           {
             "name": "ip-address",
@@ -6095,7 +6095,7 @@
           {
             "name": "jose",
             "purl": "",
-            "version": "6.3.0"
+            "version": "6.3.1"
           },
           {
             "name": "js-base64",
@@ -6380,7 +6380,7 @@
           {
             "name": "linkify-it",
             "purl": "",
-            "version": "4.0.1"
+            "version": "5.0.0"
           },
           {
             "name": "linkifyjs",
@@ -6418,19 +6418,9 @@
             "version": "4.5.0"
           },
           {
-            "name": "lodash.defaults",
-            "purl": "",
-            "version": "4.2.0"
-          },
-          {
             "name": "lodash.includes",
             "purl": "",
             "version": "4.3.0"
-          },
-          {
-            "name": "lodash.isarguments",
-            "purl": "",
-            "version": "3.1.0"
           },
           {
             "name": "lodash.isboolean",
@@ -6550,7 +6540,7 @@
           {
             "name": "markdown-it",
             "purl": "",
-            "version": "13.0.2"
+            "version": "14.3.3"
           },
           {
             "name": "markdown-it-emoji",
@@ -6650,7 +6640,7 @@
           {
             "name": "mdurl",
             "purl": "",
-            "version": "1.0.1"
+            "version": "2.1.0"
           },
           {
             "name": "media-typer",
@@ -7015,7 +7005,7 @@
           {
             "name": "mysql2",
             "purl": "",
-            "version": "3.23.1"
+            "version": "3.26.1"
           },
           {
             "name": "mz",
@@ -7025,32 +7015,27 @@
           {
             "name": "n8n",
             "purl": "",
-            "version": "2.50.8"
+            "version": "2.50.9"
           },
           {
             "name": "n8n-core",
             "purl": "",
-            "version": "2.50.8"
+            "version": "2.50.9"
           },
           {
             "name": "n8n-editor-ui",
             "purl": "",
-            "version": "2.50.6"
+            "version": "2.50.7"
           },
           {
             "name": "n8n-nodes-base",
             "purl": "",
-            "version": "2.50.8"
+            "version": "2.50.9"
           },
           {
             "name": "n8n-workflow",
             "purl": "",
-            "version": "2.50.7"
-          },
-          {
-            "name": "named-placeholders",
-            "purl": "",
-            "version": "1.1.6"
+            "version": "2.50.8"
           },
           {
             "name": "nan",
@@ -7085,7 +7070,7 @@
           {
             "name": "negotiator",
             "purl": "",
-            "version": "0.6.4"
+            "version": "0.6.5"
           },
           {
             "name": "neo-async",
@@ -7385,7 +7370,7 @@
           {
             "name": "openapi3-ts",
             "purl": "",
-            "version": "4.6.2"
+            "version": "4.6.3"
           },
           {
             "name": "openid-client",
@@ -7660,7 +7645,7 @@
           {
             "name": "playwright",
             "purl": "",
-            "version": "1.65.2"
+            "version": "1.66.0"
           },
           {
             "name": "playwright-core",
@@ -7795,7 +7780,7 @@
           {
             "name": "prosemirror-changeset",
             "purl": "",
-            "version": "2.4.6"
+            "version": "2.4.7"
           },
           {
             "name": "prosemirror-commands",
@@ -7855,7 +7840,7 @@
           {
             "name": "prosemirror-view",
             "purl": "",
-            "version": "1.44.1"
+            "version": "1.44.3"
           },
           {
             "name": "proto3-json-serializer",
@@ -8035,7 +8020,7 @@
           {
             "name": "remend",
             "purl": "",
-            "version": "1.5.1"
+            "version": "1.5.2"
           },
           {
             "name": "remove-trailing-slash",
@@ -8325,7 +8310,7 @@
           {
             "name": "simple-git",
             "purl": "",
-            "version": "4.0.2"
+            "version": "4.1.0"
           },
           {
             "name": "simple-lru-cache",
@@ -8620,7 +8605,7 @@
           {
             "name": "tedious",
             "purl": "",
-            "version": "20.4.3"
+            "version": "20.4.4"
           },
           {
             "name": "teeny-request",
@@ -8875,7 +8860,7 @@
           {
             "name": "uc.micro",
             "purl": "",
-            "version": "1.0.6"
+            "version": "2.1.0"
           },
           {
             "name": "uglify-js",
@@ -9180,7 +9165,7 @@
           {
             "name": "ws",
             "purl": "",
-            "version": "5.2.8"
+            "version": "5.2.9"
           },
           {
             "name": "wsl-utils",
@@ -9491,12 +9476,12 @@
         "freebsd": 130,
         "go": 10,
         "java": 0,
-        "node": 1664,
+        "node": 1661,
         "php": 0,
         "python": 22,
         "ruby": 0,
         "rust": 10,
-        "total": 1836
+        "total": 1833
       }
     }
   }
