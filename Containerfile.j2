@@ -33,9 +33,7 @@ RUN pkg update && \
 
 # --os linux installs linux variant of libsql (JS/WASM only, no native binary); n8n uses sqlite3
 # Install n8n via a local wrapper (not `npm install -g`, which can't use
-# `overrides`) to pin @langchain/core and zod to versions that coexist --
-# npm's unpinned resolution leaves incompatible duplicates that crash n8n
-# on startup. --force still needed for libsql's platform check.
+# `overrides`). --force is still needed for libsql's platform check.
 # n8n bundles the Kafka node (@confluentinc/kafka-javascript), whose native
 # librdkafka binding does not build on FreeBSD (bundled librdkafka fails to link
 # under lld; the wrapper also needs RTTI which node-gyp disables). Stub it with an
@@ -48,7 +46,7 @@ RUN mkdir -p /tmp/kafka-stub && \
     printf '%s' '{"name":"@confluentinc/kafka-javascript","version":"1.9.1","main":"index.js"}' > /tmp/kafka-stub/package.json && \
     printf 'module.exports = {};\n' > /tmp/kafka-stub/index.js && \
     mkdir -p /tmp/n8n-install && cd /tmp/n8n-install && \
-    printf '%s' '{"name":"n8n-wrapper","private":true,"dependencies":{"n8n":"*"},"overrides":{"@langchain/core":"1.1.48","zod":"3.25.76","@confluentinc/kafka-javascript":"file:/tmp/kafka-stub"}}' > package.json && \
+    printf '%s' '{"name":"n8n-wrapper","private":true,"dependencies":{"n8n":"*"},"overrides":{"@confluentinc/kafka-javascript":"file:/tmp/kafka-stub"}}' > package.json && \
     echo 'allow-scripts=sqlite3,isolated-vm,@parcel/watcher,msgpackr-extract,cpu-features,ssh2,protobufjs,@sentry/node-native-stacktrace,@sentry/node-cpu-profiler' > .npmrc && \
     npm install --force --install-links && \
     node -e "require('/tmp/n8n-install/node_modules/sqlite3')" && \
