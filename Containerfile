@@ -4,7 +4,7 @@
 # Source: Containerfile.j2
 # --------------------------------------------------------------------------
 
-ARG BASE_VERSION=15.1
+ARG BASE_VERSION=15
 ARG NODE_VERSION=24
 ARG PYTHON_VERSION=313
 FROM ghcr.io/daemonless/base-exec:${BASE_VERSION} AS builder
