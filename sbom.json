@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-24T15:19:36Z",
+  "generated": "2026-12-29T22:55:18Z",
   "image": "n8n",
   "tags": {
     "latest": {
-      "app_version": "2.50.20",
+      "app_version": "2.50.21",
       "arch": "amd64",
-      "generated": "2026-12-24T15:15:46Z",
+      "generated": "2026-12-29T22:51:44Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -14,245 +14,238 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-audit-lib",
-            "version": "15.1"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-blocklist",
-            "version": "15.1"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-bzip2-lib",
-            "version": "15.1"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-certctl",
-            "version": "15.1"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-clibs",
-            "version": "15.1p4"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-clibs-lib32",
-            "version": "15.1p4"
-          },
-          {
-            "licenses": [
-              "CDDL-1.0"
-            ],
-            "name": "FreeBSD-ctf-lib",
-            "version": "15.1"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD-3-Clause"
             ],
             "name": "FreeBSD-dhclient",
-            "version": "15.1p4"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-fetch",
-            "version": "15.1"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-kerberos-lib",
-            "version": "15.1p8"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-libarchive",
-            "version": "15.1p7"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-libbsdstat",
-            "version": "15.1"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-libcasper",
-            "version": "15.1p4"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-libexecinfo",
-            "version": "15.1"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-libldns",
-            "version": "15.1p7"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-libmagic",
-            "version": "15.1"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-libucl",
-            "version": "15.1"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-locales",
-            "version": "15.1"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-mtree",
-            "version": "15.1p2"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-ncurses-lib",
-            "version": "15.1"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-openssl",
-            "version": "15.1p7"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-openssl-lib",
-            "version": "15.1p7"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-pam-lib",
-            "version": "15.1"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-pkg-bootstrap",
-            "version": "15.1p7"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-rc",
-            "version": "15.1"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-resolvconf",
-            "version": "15.1"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p8"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-tcpd",
-            "version": "15.1"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-ufs-lib",
-            "version": "15.1"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-utilities",
-            "version": "15.1p8"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-xz-lib",
-            "version": "15.1"
+            "version": "15.2"
           },
           {
             "licenses": [
               "CDDL-1.0"
             ],
             "name": "FreeBSD-zfs-lib",
-            "version": "15.1p7"
+            "version": "15.2"
           },
           {
             "licenses": [
               "Zlib"
             ],
             "name": "FreeBSD-zlib",
-            "version": "15.1"
+            "version": "15.2"
           },
           {
             "licenses": [
               "PD"
             ],
             "name": "FreeBSD-zoneinfo",
-            "version": "15.1p7"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-zstd-lib",
-            "version": "15.1"
+            "version": "15.2"
           },
           {
             "licenses": [
@@ -832,7 +825,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg-slim",
-            "version": "0.1.3"
+            "version": "0.1.5"
           },
           {
             "licenses": [
@@ -1015,17 +1008,17 @@
           {
             "name": "@ai-sdk/amazon-bedrock",
             "purl": "",
-            "version": "5.0.172"
+            "version": "5.0.173"
           },
           {
             "name": "@ai-sdk/anthropic",
             "purl": "",
-            "version": "4.0.128"
+            "version": "4.0.129"
           },
           {
             "name": "@ai-sdk/azure",
             "purl": "",
-            "version": "4.0.152"
+            "version": "4.0.153"
           },
           {
             "name": "@ai-sdk/cohere",
@@ -1040,7 +1033,7 @@
           {
             "name": "@ai-sdk/gateway",
             "purl": "",
-            "version": "4.0.180"
+            "version": "4.0.182"
           },
           {
             "name": "@ai-sdk/google",
@@ -1050,7 +1043,7 @@
           {
             "name": "@ai-sdk/google-vertex",
             "purl": "",
-            "version": "5.0.172"
+            "version": "5.0.173"
           },
           {
             "name": "@ai-sdk/groq",
@@ -1060,7 +1053,7 @@
           {
             "name": "@ai-sdk/minimax",
             "purl": "",
-            "version": "3.0.105"
+            "version": "3.0.106"
           },
           {
             "name": "@ai-sdk/mistral",
@@ -1075,7 +1068,7 @@
           {
             "name": "@ai-sdk/openai",
             "purl": "",
-            "version": "4.0.144"
+            "version": "4.0.145"
           },
           {
             "name": "@ai-sdk/openai-compatible",
@@ -1085,7 +1078,7 @@
           {
             "name": "@ai-sdk/otel",
             "purl": "",
-            "version": "1.0.211"
+            "version": "1.0.213"
           },
           {
             "name": "@ai-sdk/provider",
@@ -1155,12 +1148,12 @@
           {
             "name": "@aws-sdk/checksums",
             "purl": "",
-            "version": "3.1003.0"
+            "version": "3.1003.2"
           },
           {
             "name": "@aws-sdk/client-bedrock-agent-runtime",
             "purl": "",
-            "version": "3.1197.0"
+            "version": "3.1199.0"
           },
           {
             "name": "@aws-sdk/client-bedrock-runtime",
@@ -1175,17 +1168,17 @@
           {
             "name": "@aws-sdk/client-kendra",
             "purl": "",
-            "version": "3.1197.0"
+            "version": "3.1199.0"
           },
           {
             "name": "@aws-sdk/client-s3",
             "purl": "",
-            "version": "3.1197.0"
+            "version": "3.1199.0"
           },
           {
             "name": "@aws-sdk/client-sagemaker",
             "purl": "",
-            "version": "3.1197.0"
+            "version": "3.1199.0"
           },
           {
             "name": "@aws-sdk/client-secrets-manager",
@@ -1200,7 +1193,7 @@
           {
             "name": "@aws-sdk/client-sts",
             "purl": "",
-            "version": "3.1197.0"
+            "version": "3.1199.0"
           },
           {
             "name": "@aws-sdk/core",
@@ -1260,7 +1253,7 @@
           {
             "name": "@aws-sdk/ec2-metadata-service",
             "purl": "",
-            "version": "3.1197.0"
+            "version": "3.1199.0"
           },
           {
             "name": "@aws-sdk/eventstream-handler-node",
@@ -1270,7 +1263,7 @@
           {
             "name": "@aws-sdk/lib-storage",
             "purl": "",
-            "version": "3.1197.0"
+            "version": "3.1199.0"
           },
           {
             "name": "@aws-sdk/middleware-bucket-endpoint",
@@ -1360,7 +1353,7 @@
           {
             "name": "@aws-sdk/token-providers",
             "purl": "",
-            "version": "3.1197.0"
+            "version": "3.1199.0"
           },
           {
             "name": "@aws-sdk/types",
@@ -1545,7 +1538,7 @@
           {
             "name": "@borewit/text-codec",
             "purl": "",
-            "version": "0.2.3"
+            "version": "1.0.0"
           },
           {
             "name": "@browserbasehq/sdk",
@@ -1805,7 +1798,7 @@
           {
             "name": "@iconify-json/lucide",
             "purl": "",
-            "version": "1.2.169"
+            "version": "1.2.170"
           },
           {
             "name": "@iconify/types",
@@ -2150,27 +2143,27 @@
           {
             "name": "@n8n/agents",
             "purl": "",
-            "version": "0.35.17"
+            "version": "0.35.18"
           },
           {
             "name": "@n8n/ai-node-sdk",
             "purl": "",
-            "version": "0.40.17"
+            "version": "0.40.18"
           },
           {
             "name": "@n8n/ai-utilities",
             "purl": "",
-            "version": "0.43.17"
+            "version": "0.43.18"
           },
           {
             "name": "@n8n/ai-workflow-builder",
             "purl": "",
-            "version": "1.50.17"
+            "version": "1.50.18"
           },
           {
             "name": "@n8n/api-types",
             "purl": "",
-            "version": "1.50.16"
+            "version": "1.50.17"
           },
           {
             "name": "@n8n/app-sdk",
@@ -2180,72 +2173,72 @@
           {
             "name": "@n8n/backend-common",
             "purl": "",
-            "version": "1.50.17"
+            "version": "1.50.18"
           },
           {
             "name": "@n8n/backend-module-apps",
             "purl": "",
-            "version": "0.6.19"
+            "version": "0.6.20"
           },
           {
             "name": "@n8n/backend-module-code-sandbox",
             "purl": "",
-            "version": "0.3.19"
+            "version": "0.3.20"
           },
           {
             "name": "@n8n/backend-module-data-table",
             "purl": "",
-            "version": "0.5.19"
+            "version": "0.5.20"
           },
           {
             "name": "@n8n/backend-module-execution-ledger",
             "purl": "",
-            "version": "0.4.19"
+            "version": "0.4.20"
           },
           {
             "name": "@n8n/backend-module-execution-limits",
             "purl": "",
-            "version": "0.5.19"
+            "version": "0.5.20"
           },
           {
             "name": "@n8n/backend-module-insights",
             "purl": "",
-            "version": "0.8.19"
+            "version": "0.8.20"
           },
           {
             "name": "@n8n/backend-module-quick-connect",
             "purl": "",
-            "version": "0.7.19"
+            "version": "0.7.20"
           },
           {
             "name": "@n8n/backend-module-workflow-builder",
             "purl": "",
-            "version": "0.7.19"
+            "version": "0.7.20"
           },
           {
             "name": "@n8n/backend-network",
             "purl": "",
-            "version": "1.24.17"
+            "version": "1.24.18"
           },
           {
             "name": "@n8n/backend-services",
             "purl": "",
-            "version": "1.10.19"
+            "version": "1.10.20"
           },
           {
             "name": "@n8n/blob-storage",
             "purl": "",
-            "version": "1.18.19"
+            "version": "1.18.20"
           },
           {
             "name": "@n8n/chat-hub",
             "purl": "",
-            "version": "1.43.16"
+            "version": "1.43.17"
           },
           {
             "name": "@n8n/client-oauth2",
             "purl": "",
-            "version": "1.32.17"
+            "version": "1.32.18"
           },
           {
             "name": "@n8n/config",
@@ -2260,12 +2253,12 @@
           {
             "name": "@n8n/db",
             "purl": "",
-            "version": "1.50.19"
+            "version": "1.50.20"
           },
           {
             "name": "@n8n/decorators",
             "purl": "",
-            "version": "1.50.16"
+            "version": "1.50.17"
           },
           {
             "name": "@n8n/di",
@@ -2300,12 +2293,12 @@
           {
             "name": "@n8n/inbound-auth",
             "purl": "",
-            "version": "0.9.15"
+            "version": "0.9.16"
           },
           {
             "name": "@n8n/instance-ai",
             "purl": "",
-            "version": "1.35.18"
+            "version": "1.35.19"
           },
           {
             "name": "@n8n/json-schema-to-zod",
@@ -2325,12 +2318,12 @@
           {
             "name": "@n8n/n8n-nodes-langchain",
             "purl": "",
-            "version": "2.50.19"
+            "version": "2.50.20"
           },
           {
             "name": "@n8n/node-engine-compatibility",
             "purl": "",
-            "version": "0.18.19"
+            "version": "0.18.20"
           },
           {
             "name": "@n8n/permissions",
@@ -2345,7 +2338,7 @@
           {
             "name": "@n8n/scheduler",
             "purl": "",
-            "version": "1.19.16"
+            "version": "1.19.17"
           },
           {
             "name": "@n8n/syslog-client",
@@ -2355,12 +2348,12 @@
           {
             "name": "@n8n/task-runner",
             "purl": "",
-            "version": "2.50.19"
+            "version": "2.50.20"
           },
           {
             "name": "@n8n/telemetry",
             "purl": "",
-            "version": "1.18.16"
+            "version": "1.18.17"
           },
           {
             "name": "@n8n/tournament",
@@ -2385,12 +2378,12 @@
           {
             "name": "@n8n/workflow-engine-check",
             "purl": "",
-            "version": "0.3.15"
+            "version": "0.3.16"
           },
           {
             "name": "@n8n/workflow-sdk",
             "purl": "",
-            "version": "0.43.16"
+            "version": "0.43.17"
           },
           {
             "name": "@n8n_io/ai-assistant-sdk",
@@ -2800,7 +2793,7 @@
           {
             "name": "@posthog/core",
             "purl": "",
-            "version": "1.74.5"
+            "version": "1.74.8"
           },
           {
             "name": "@posthog/types",
@@ -2940,17 +2933,17 @@
           {
             "name": "@sentry/core",
             "purl": "",
-            "version": "10.78.2"
+            "version": "10.78.3"
           },
           {
             "name": "@sentry/node",
             "purl": "",
-            "version": "10.78.2"
+            "version": "10.78.3"
           },
           {
             "name": "@sentry/node-core",
             "purl": "",
-            "version": "10.78.2"
+            "version": "10.78.3"
           },
           {
             "name": "@sentry/node-cpu-profiler",
@@ -2970,7 +2963,7 @@
           {
             "name": "@sentry/opentelemetry",
             "purl": "",
-            "version": "10.78.2"
+            "version": "10.78.3"
           },
           {
             "name": "@sentry/profiling-node",
@@ -2985,7 +2978,7 @@
           {
             "name": "@sentry/server-utils",
             "purl": "",
-            "version": "10.78.2"
+            "version": "10.78.3"
           },
           {
             "name": "@shanghaikid/parquetjs",
@@ -3065,7 +3058,7 @@
           {
             "name": "@smithy/core",
             "purl": "",
-            "version": "3.43.3"
+            "version": "3.44.0"
           },
           {
             "name": "@smithy/credential-provider-imds",
@@ -3340,7 +3333,7 @@
           {
             "name": "@thednp/dommatrix",
             "purl": "",
-            "version": "3.1.7"
+            "version": "3.1.8"
           },
           {
             "name": "@tokenizer/inflate",
@@ -3675,7 +3668,7 @@
           {
             "name": "ai",
             "purl": "",
-            "version": "7.1.20"
+            "version": "7.1.22"
           },
           {
             "name": "ajv",
@@ -3821,6 +3814,16 @@
             "name": "async",
             "purl": "",
             "version": "3.2.6"
+          },
+          {
+            "name": "async-function",
+            "purl": "",
+            "version": "1.0.0"
+          },
+          {
+            "name": "async-generator-function",
+            "purl": "",
+            "version": "1.0.0"
           },
           {
             "name": "async-limiter",
@@ -4410,7 +4413,7 @@
           {
             "name": "cssomnom",
             "purl": "",
-            "version": "0.1.12"
+            "version": "0.1.13"
           },
           {
             "name": "cssstyle",
@@ -4795,12 +4798,12 @@
           {
             "name": "eventsource",
             "purl": "",
-            "version": "2.0.2"
+            "version": "2.0.3"
           },
           {
             "name": "eventsource-parser",
             "purl": "",
-            "version": "3.1.1"
+            "version": "3.1.2"
           },
           {
             "name": "execa",
@@ -4860,7 +4863,7 @@
           {
             "name": "fast-json-patch",
             "purl": "",
-            "version": "3.2.0"
+            "version": "3.2.1"
           },
           {
             "name": "fast-unique-numbers",
@@ -5080,7 +5083,7 @@
           {
             "name": "get-intrinsic",
             "purl": "",
-            "version": "1.3.0"
+            "version": "1.3.2"
           },
           {
             "name": "get-port",
@@ -5155,7 +5158,7 @@
           {
             "name": "graphql",
             "purl": "",
-            "version": "16.15.0"
+            "version": "16.16.0"
           },
           {
             "name": "graphql-request",
@@ -5290,7 +5293,7 @@
           {
             "name": "https-proxy-agent",
             "purl": "",
-            "version": "5.0.1"
+            "version": "5.0.2"
           },
           {
             "name": "human-signals",
@@ -5315,7 +5318,7 @@
           {
             "name": "iconv-lite",
             "purl": "",
-            "version": "0.4.24"
+            "version": "0.4.25"
           },
           {
             "name": "ics",
@@ -5660,7 +5663,7 @@
           {
             "name": "json-schema-traverse",
             "purl": "",
-            "version": "1.0.0"
+            "version": "1.1.0"
           },
           {
             "name": "json-schema-typed",
@@ -5765,7 +5768,7 @@
           {
             "name": "langsmith",
             "purl": "",
-            "version": "0.16.2"
+            "version": "0.16.3"
           },
           {
             "name": "launder",
@@ -5990,12 +5993,12 @@
           {
             "name": "magic-bytes.js",
             "purl": "",
-            "version": "1.14.2"
+            "version": "1.14.5"
           },
           {
             "name": "magic-string",
             "purl": "",
-            "version": "1.5.3"
+            "version": "1.5.4"
           },
           {
             "name": "mailparser",
@@ -6025,7 +6028,7 @@
           {
             "name": "markdown-it",
             "purl": "",
-            "version": "14.4.0"
+            "version": "14.4.1"
           },
           {
             "name": "markdown-it-emoji",
@@ -6120,7 +6123,7 @@
           {
             "name": "memium",
             "purl": "",
-            "version": "1.1.2"
+            "version": "1.2.0"
           },
           {
             "name": "memory-pager",
@@ -6460,12 +6463,12 @@
           {
             "name": "n8n",
             "purl": "",
-            "version": "2.50.20"
+            "version": "2.50.21"
           },
           {
             "name": "n8n-core",
             "purl": "",
-            "version": "2.50.19"
+            "version": "2.50.20"
           },
           {
             "name": "n8n-editor-ui",
@@ -6475,12 +6478,12 @@
           {
             "name": "n8n-nodes-base",
             "purl": "",
-            "version": "2.50.18"
+            "version": "2.50.19"
           },
           {
             "name": "n8n-workflow",
             "purl": "",
-            "version": "2.50.15"
+            "version": "2.50.16"
           },
           {
             "name": "nan",
@@ -7495,7 +7498,7 @@
           {
             "name": "sax",
             "purl": "",
-            "version": "2.0.0"
+            "version": "2.0.1"
           },
           {
             "name": "saxes",
@@ -7585,7 +7588,7 @@
           {
             "name": "shell-quote",
             "purl": "",
-            "version": "1.12.0"
+            "version": "1.12.1"
           },
           {
             "name": "shelljs",
@@ -7745,7 +7748,7 @@
           {
             "name": "sql-escaper",
             "purl": "",
-            "version": "1.10.5"
+            "version": "1.10.6"
           },
           {
             "name": "sqlite3",
@@ -8030,7 +8033,7 @@
           {
             "name": "token-types",
             "purl": "",
-            "version": "6.2.1"
+            "version": "6.2.2"
           },
           {
             "name": "toml",
@@ -8295,7 +8298,7 @@
           {
             "name": "utilium",
             "purl": "",
-            "version": "3.16.0"
+            "version": "3.17.0"
           },
           {
             "name": "uuid",
@@ -8778,15 +8781,15 @@
       "source": "upstream",
       "summary": {
         "dotnet": 0,
-        "freebsd": 130,
+        "freebsd": 129,
         "go": 9,
         "java": 0,
-        "node": 1523,
+        "node": 1525,
         "php": 0,
         "python": 22,
         "ruby": 0,
         "rust": 10,
-        "total": 1694
+        "total": 1695
       }
     }
   }
