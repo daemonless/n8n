@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-29T22:55:18Z",
+  "generated": "2026-12-30T11:58:00Z",
   "image": "n8n",
   "tags": {
     "latest": {
-      "app_version": "2.50.21",
+      "app_version": "2.50.22",
       "arch": "amd64",
-      "generated": "2026-12-29T22:51:44Z",
+      "generated": "2026-12-30T11:54:13Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1033,17 +1033,17 @@
           {
             "name": "@ai-sdk/gateway",
             "purl": "",
-            "version": "4.0.182"
+            "version": "4.0.183"
           },
           {
             "name": "@ai-sdk/google",
             "purl": "",
-            "version": "4.0.149"
+            "version": "4.0.150"
           },
           {
             "name": "@ai-sdk/google-vertex",
             "purl": "",
-            "version": "5.0.173"
+            "version": "5.0.174"
           },
           {
             "name": "@ai-sdk/groq",
@@ -1078,7 +1078,7 @@
           {
             "name": "@ai-sdk/otel",
             "purl": "",
-            "version": "1.0.213"
+            "version": "1.0.214"
           },
           {
             "name": "@ai-sdk/provider",
@@ -2178,42 +2178,42 @@
           {
             "name": "@n8n/backend-module-apps",
             "purl": "",
-            "version": "0.6.20"
+            "version": "0.6.21"
           },
           {
             "name": "@n8n/backend-module-code-sandbox",
             "purl": "",
-            "version": "0.3.20"
+            "version": "0.3.21"
           },
           {
             "name": "@n8n/backend-module-data-table",
             "purl": "",
-            "version": "0.5.20"
+            "version": "0.5.21"
           },
           {
             "name": "@n8n/backend-module-execution-ledger",
             "purl": "",
-            "version": "0.4.20"
+            "version": "0.4.21"
           },
           {
             "name": "@n8n/backend-module-execution-limits",
             "purl": "",
-            "version": "0.5.20"
+            "version": "0.5.21"
           },
           {
             "name": "@n8n/backend-module-insights",
             "purl": "",
-            "version": "0.8.20"
+            "version": "0.8.21"
           },
           {
             "name": "@n8n/backend-module-quick-connect",
             "purl": "",
-            "version": "0.7.20"
+            "version": "0.7.21"
           },
           {
             "name": "@n8n/backend-module-workflow-builder",
             "purl": "",
-            "version": "0.7.20"
+            "version": "0.7.21"
           },
           {
             "name": "@n8n/backend-network",
@@ -2223,7 +2223,7 @@
           {
             "name": "@n8n/backend-services",
             "purl": "",
-            "version": "1.10.20"
+            "version": "1.10.21"
           },
           {
             "name": "@n8n/blob-storage",
@@ -2253,7 +2253,7 @@
           {
             "name": "@n8n/db",
             "purl": "",
-            "version": "1.50.20"
+            "version": "1.50.21"
           },
           {
             "name": "@n8n/decorators",
@@ -2793,7 +2793,7 @@
           {
             "name": "@posthog/core",
             "purl": "",
-            "version": "1.74.8"
+            "version": "1.74.9"
           },
           {
             "name": "@posthog/types",
@@ -3668,7 +3668,7 @@
           {
             "name": "ai",
             "purl": "",
-            "version": "7.1.22"
+            "version": "7.1.23"
           },
           {
             "name": "ajv",
@@ -3853,7 +3853,7 @@
           {
             "name": "avsc",
             "purl": "",
-            "version": "5.7.9"
+            "version": "5.7.10"
           },
           {
             "name": "aws-ssl-profiles",
@@ -6028,7 +6028,7 @@
           {
             "name": "markdown-it",
             "purl": "",
-            "version": "14.4.1"
+            "version": "14.5.0"
           },
           {
             "name": "markdown-it-emoji",
@@ -6463,7 +6463,7 @@
           {
             "name": "n8n",
             "purl": "",
-            "version": "2.50.21"
+            "version": "2.50.22"
           },
           {
             "name": "n8n-core",
@@ -6473,7 +6473,7 @@
           {
             "name": "n8n-editor-ui",
             "purl": "",
-            "version": "2.50.15"
+            "version": "2.50.16"
           },
           {
             "name": "n8n-nodes-base",
@@ -6788,7 +6788,7 @@
           {
             "name": "openapi3-ts",
             "purl": "",
-            "version": "4.6.3"
+            "version": "4.7.0"
           },
           {
             "name": "openid-client",
