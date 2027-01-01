@@ -1,11 +1,11 @@
 {
-  "generated": "2027-01-01T00:08:28Z",
+  "generated": "2027-01-01T21:29:20Z",
   "image": "n8n",
   "tags": {
     "latest": {
-      "app_version": "2.50.23",
+      "app_version": "2.50.24",
       "arch": "amd64",
-      "generated": "2027-01-01T00:06:04Z",
+      "generated": "2027-01-01T21:27:12Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1505,12 +1505,12 @@
           {
             "name": "@azure/msal-browser",
             "purl": "",
-            "version": "5.32.0"
+            "version": "5.32.1"
           },
           {
             "name": "@azure/msal-common",
             "purl": "",
-            "version": "16.18.1"
+            "version": "16.18.2"
           },
           {
             "name": "@azure/msal-node",
@@ -1560,7 +1560,7 @@
           {
             "name": "@cfworker/json-schema",
             "purl": "",
-            "version": "4.6.0"
+            "version": "4.6.1"
           },
           {
             "name": "@chat-adapter/discord",
@@ -2185,42 +2185,42 @@
           {
             "name": "@n8n/backend-module-apps",
             "purl": "",
-            "version": "0.6.22"
+            "version": "0.6.23"
           },
           {
             "name": "@n8n/backend-module-code-sandbox",
             "purl": "",
-            "version": "0.3.22"
+            "version": "0.3.23"
           },
           {
             "name": "@n8n/backend-module-data-table",
             "purl": "",
-            "version": "0.5.22"
+            "version": "0.5.23"
           },
           {
             "name": "@n8n/backend-module-execution-ledger",
             "purl": "",
-            "version": "0.4.22"
+            "version": "0.4.23"
           },
           {
             "name": "@n8n/backend-module-execution-limits",
             "purl": "",
-            "version": "0.5.22"
+            "version": "0.5.23"
           },
           {
             "name": "@n8n/backend-module-insights",
             "purl": "",
-            "version": "0.8.22"
+            "version": "0.8.23"
           },
           {
             "name": "@n8n/backend-module-quick-connect",
             "purl": "",
-            "version": "0.7.22"
+            "version": "0.7.23"
           },
           {
             "name": "@n8n/backend-module-workflow-builder",
             "purl": "",
-            "version": "0.7.22"
+            "version": "0.7.23"
           },
           {
             "name": "@n8n/backend-network",
@@ -2230,7 +2230,7 @@
           {
             "name": "@n8n/backend-services",
             "purl": "",
-            "version": "1.10.22"
+            "version": "1.10.23"
           },
           {
             "name": "@n8n/blob-storage",
@@ -2260,7 +2260,7 @@
           {
             "name": "@n8n/db",
             "purl": "",
-            "version": "1.50.22"
+            "version": "1.50.23"
           },
           {
             "name": "@n8n/decorators",
@@ -2325,12 +2325,12 @@
           {
             "name": "@n8n/n8n-nodes-langchain",
             "purl": "",
-            "version": "2.50.21"
+            "version": "2.50.22"
           },
           {
             "name": "@n8n/node-engine-compatibility",
             "purl": "",
-            "version": "0.18.21"
+            "version": "0.18.22"
           },
           {
             "name": "@n8n/permissions",
@@ -2355,7 +2355,7 @@
           {
             "name": "@n8n/task-runner",
             "purl": "",
-            "version": "2.50.21"
+            "version": "2.50.22"
           },
           {
             "name": "@n8n/telemetry",
@@ -5295,7 +5295,7 @@
           {
             "name": "http-proxy-middleware",
             "purl": "",
-            "version": "3.0.11"
+            "version": "3.0.12"
           },
           {
             "name": "https-proxy-agent",
@@ -5630,7 +5630,7 @@
           {
             "name": "js-yaml",
             "purl": "",
-            "version": "4.3.3"
+            "version": "4.4.0"
           },
           {
             "name": "jsbn",
@@ -6470,22 +6470,22 @@
           {
             "name": "n8n",
             "purl": "",
-            "version": "2.50.23"
+            "version": "2.50.24"
           },
           {
             "name": "n8n-core",
             "purl": "",
-            "version": "2.50.21"
+            "version": "2.50.22"
           },
           {
             "name": "n8n-editor-ui",
             "purl": "",
-            "version": "2.50.16"
+            "version": "2.50.17"
           },
           {
             "name": "n8n-nodes-base",
             "purl": "",
-            "version": "2.50.20"
+            "version": "2.50.21"
           },
           {
             "name": "n8n-workflow",
@@ -8495,7 +8495,7 @@
           {
             "name": "xml-crypto",
             "purl": "",
-            "version": "6.4.0"
+            "version": "6.4.1"
           },
           {
             "name": "xml-escape",
