@@ -3,7 +3,7 @@ name: n8n
 x-daemonless:
   title: "n8n"
   icon: ":simple-n8n:"
-  category: "Utilities"
+  category: "Automation & Comms"
   description: "Fair-code workflow automation platform with native AI capabilities — combine visual building with custom code and 400+ integrations."
   upstream_url: "https://github.com/n8n-io/n8n"
   web_url: "https://n8n.io/"
